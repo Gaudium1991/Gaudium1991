@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Gaudium 👋</h1>
-<h3 align="center">🛡️ Microsoft Security MVP · SIEM & XDR</h3>
+<h1 align="center">Hi, I'm Guido👋</h1>
+<h3 align="center">🛡️ Microsoft Security MVP · SIEM & XDR & Microsoft Purview</h3>
 
 <p align="center">
   <a href="https://mvp.microsoft.com/it-IT/MVP/profile/0f21f766-f8d4-4616-ab3d-fac95b49f643"><img src="https://img.shields.io/badge/Microsoft-Security%20MVP-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Security MVP"/></a>
