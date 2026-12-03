@@ -10,7 +10,7 @@
 
 ## 🚀 About me
 
-I'm a **Microsoft Security MVP** specialized in **SIEM & XDR**.
+I'm a **Microsoft Security MVP** specialized in **SIEM & XDR & Microsoft Purview**.
 I build scripts and tools that help people get the most out of Microsoft Security products, **with less effort and better results**.
 
 - 🔍 Focus: **Microsoft Sentinel**, **Microsoft Defender XDR**, **Defender for Endpoint**, **Azure Arc**
